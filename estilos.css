@@ -1,0 +1,63 @@
+ body {
+     background-color: PeachPuff;
+   }
+   article section div{
+     background-color: #F57627;
+     width: 75%;
+     float: left;
+
+}
+ aside div {
+   width: 24%;
+   float: left;
+   background-color: #d7aaf0;
+
+}
+  img {
+  width: 100%;
+  height: auto;
+  }
+article section div img {
+    width: 49%;
+    height: auto;
+}
+
+ ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #e0f255;
+  background-color: #d8f673;
+}
+
+li {
+  float: left;
+  font-size: 24px;
+}
+
+li a {
+  display: block;
+  color: #666;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover:not(.active) {
+  background-color: #f70303;
+}
+
+ li a.active {
+color: rgb(255, 255, 255); 
+background-color: #9904aa
+}
+
+p {
+   font-size: 24px;
+}
+    footer div{
+        background-color: rgb(43, 139, 110);
+        text-align: center;
+        float: left;
+}
